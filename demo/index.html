@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starforge – Modulares Raumschiff-Framework für PixiJS</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 L26 26 L16 20 L6 26 Z' fill='%236cc4ff'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">◆</span>
+        <span class="brand-name">Starforge</span>
+        <span class="brand-sub">Modulares Raumschiff-Framework für PixiJS</span>
+      </div>
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Bereiche"></nav>
+    </header>
+    <main class="layout">
+      <section class="stage" id="stage" aria-label="Darstellung">
+        <div class="labels" id="labels"></div>
+        <div class="hud" id="hud"></div>
+        <div class="loading" id="loading">Lade Renderer …</div>
+      </section>
+      <aside class="panel" id="panel" aria-label="Steuerung"></aside>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
